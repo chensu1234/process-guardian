@@ -1,0 +1,4 @@
+# process-guardian gitignore
+*.log
+*.state
+*.pid
